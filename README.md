@@ -1,7 +1,7 @@
 <center><h1>Dowload Organizer for Windows</h1></center>
 <p>Program ini untuk mengatur dan menyusun ekstensi agar rapih file yang di Download dari Browser</p>
 <p>format dan ekstensi akan otomatis masuk ke dalam setiap folder masing-masing kategori</p>
-<p>Daftar Kategori</p>
+<p>Daftar Kategori setiap folder :</p>
 
 <table>
   <thead>
