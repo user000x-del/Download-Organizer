@@ -1,8 +1,7 @@
 <center><h1>Dowload Organizer for Windows</h1></center>
 <p>Program ini untuk mengatur dan menyusun ekstensi agar rapih file yang di Download dari Browser</p>
 <p>format dan ekstensi akan otomatis masuk ke dalam setiap folder masing-masing kategori</p>
-<p>Untuk menjalankan program ini taruh organizer.ps1 di folder Downloads lalu buka terminal / powershell di Downloads</p>
-<p>Cara menjalankan script pastekan <<b>organizer.ps1</b> ke folder Downloads</p>
+<p>Untuk menjalankan program ini taruh organizer.ps1 di folder Downloads</p>
 <p>Buka PowerShell, kemudian jalankan:</p>
 
 ```powershell
