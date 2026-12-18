@@ -11,4 +11,7 @@
     <th>Installers</th>
     <th>Others</th>
   </tr>
+  <tr>
+    <ul>.pdf</ul>
+  </tr>
 </table>
