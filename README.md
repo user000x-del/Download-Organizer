@@ -24,14 +24,63 @@
     <tr>
     <td>
       <ul>
-        <li>pdf</li>
+        <li>doc</li>
       </ul>
     </td>
   </tr>
     <tr>
     <td>
       <ul>
-        <li>pdf</li>
+        <li>docx</li>
+      </ul>
+    </td>
+  </tr>
+    <tr>
+    <td>
+      <ul>
+        <li>txt</li>
+      </ul>
+    </td>
+  </tr>
+    <tr>
+    <td>
+      <ul>
+        <li>rtf</li>
+      </ul>
+    </td>
+  </tr>
+    <tr>
+    <td>
+      <ul>
+        <li>xls</li>
+      </ul>
+    </td>
+  </tr>
+    <tr>
+    <td>
+      <ul>
+        <li>xlsx</li>
+      </ul>
+    </td>
+  </tr>
+    <tr>
+    <td>
+      <ul>
+        <li>ppt</li>
+      </ul>
+    </td>
+  </tr>
+    <tr>
+    <td>
+      <ul>
+        <li>pptx</li>
+      </ul>
+    </td>
+  </tr>
+    <tr>
+    <td>
+      <ul>
+        <li>csv</li>
       </ul>
     </td>
   </tr>
