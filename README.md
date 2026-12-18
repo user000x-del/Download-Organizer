@@ -12,8 +12,8 @@
     <th>Others</th>
   </tr>
   <tr>
-    <li>
-    <ul>.pdf</ul>
-    </li>
+    <ul>
+    <li>.pdf</li>
+    </ul>
   </tr>
 </table>
