@@ -2,7 +2,8 @@
 <p>Program ini untuk mengatur dan menyusun ekstensi agar rapih file yang di Download dari Browser</p>
 <p>format dan ekstensi akan otomatis masuk ke dalam setiap folder masing-masing kategori</p>
 <p>Daftar Kategori setiap folder :</p>
-
+<p>Untuk menjalankan program ini taruh organizer.ps1 di folder Downloads lalu buka terminal / powershell di Downloads</p>
+<p>ketik powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\organizer.ps1</p>
 <table>
   <thead>
     <tr>
