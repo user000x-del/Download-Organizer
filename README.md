@@ -12,8 +12,10 @@
     <th>Others</th>
   </tr>
   <tr>
+    <td>
     <ul>
     <li>.pdf</li>
     </ul>
+      </td>
   </tr>
 </table>
