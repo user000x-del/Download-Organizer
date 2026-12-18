@@ -2,6 +2,7 @@
 <p>Program ini untuk mengatur dan menyusun ekstensi agar rapih file yang di Download dari Browser</p>
 <p>format dan ekstensi akan otomatis masuk ke dalam setiap folder masing-masing kategori</p>
 <p>Daftar Kategori</p>
+
 <table>
   <thead>
     <tr>
@@ -13,6 +14,7 @@
       <th>Others</th>
     </tr>
   </thead>
+
   <tbody>
     <tr>
       <td>
@@ -36,13 +38,6 @@
           <li>7z</li>
           <li>tar</li>
           <li>gz</li>
-        </ul>
-      </td>
-      <td>
-        <ul>
-          <li>mp3</li>
-          <li>wav</li>
-          <li>flac</li>
         </ul>
       </td>
       <td>
@@ -75,7 +70,12 @@
       </td>
       <td>
         <ul>
-          <li>Others extensions</li>
+          <li>html</li>
+          <li>css</li>
+          <li>js</li>
+          <li>json</li>
+          <li>xml</li>
+          <li>log</li>
         </ul>
       </td>
     </tr>
