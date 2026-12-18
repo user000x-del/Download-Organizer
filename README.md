@@ -3,8 +3,16 @@
 <p>format dan ekstensi akan otomatis masuk ke dalam setiap folder masing-masing kategori</p>
 <p>Setiap kategori otomatis terbuat</p>
 <table>
-  <tr> Document
-    <td></td>
+  <tr>
+    <th>Kategori</th>
+    <th>Format</th>
+  </tr>
+  <tr>
+    <td>Documents</td>
+    <td>Archives</td>
+    <td>Audio</td>
+    <td>Images</td>
+    <td>Installers</td>
+    <td>Others</td>
   </tr>
 </table>
-<p>Format .pdf , .doc , .docx , .txt , .rtf , .xls , .xlsx , .ppt , .ppt , .pptx , .csv</p>
