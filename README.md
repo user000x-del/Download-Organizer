@@ -13,9 +13,22 @@
   </tr>
   <tr>
     <td>
-    <ul>
-    <li>.pdf</li>
-    </ul>
-      </td>
+      <ul>
+        <li>pdf</li>
+      </ul>
+    </td>
+    
+    <td>
+      <ul>
+        <li>doc</li>
+      </ul>
+    </td>
+
+    <td>
+      <ul>
+        <li>docx</li>
+      </ul>
+    </td>
+    
   </tr>
 </table>
