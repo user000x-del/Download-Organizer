@@ -3,7 +3,7 @@
 <p>format dan ekstensi akan otomatis masuk ke dalam setiap folder masing-masing kategori</p>
 <p>Daftar Kategori setiap folder :</p>
 <p>Untuk menjalankan program ini taruh organizer.ps1 di folder Downloads lalu buka terminal / powershell di Downloads</p>
-<p>Cara menjalankan script pastekan organizer.ps1 ke folder Downloads</p>
+<p>Cara menjalankan script pastekan <b>organizer.ps1</b> ke folder Downloads</p>
 <p>Buka PowerShell, kemudian jalankan:</p>
 
 ```powershell
