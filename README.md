@@ -4,15 +4,11 @@
 <p>Setiap kategori otomatis terbuat</p>
 <table>
   <tr>
-    <th>Kategori</th>
-    <th>Format</th>
-  </tr>
-  <tr>
-    <td>Documents</td>
-    <td>Archives</td>
-    <td>Audio</td>
-    <td>Images</td>
-    <td>Installers</td>
-    <td>Others</td>
+    <th>Documents</th>
+    <th>Archives</th>
+    <th>Audio</th>
+    <th>Images</th>
+    <th>Installers</th>
+    <th>Others</th>
   </tr>
 </table>
